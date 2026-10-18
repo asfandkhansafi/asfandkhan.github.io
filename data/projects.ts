@@ -1,5 +1,15 @@
 export const projects = [
   {
+    name: "Floorplanner",
+    image: "/img/projects/floorplanner.mp4",
+    desc: "A parametric floorplan solving engine in TypeScript — give it a building boundary, a room programme and adjacency rules, and it returns many feasible, ranked floorplans, each with a score breakdown and a provenance line explaining why it ranks where it does. Races four solver strategies into one diverse elite set, checks hard constraints against published design guides, and renders native SVG plans — deterministic per seed and fully client-side.",
+  },
+  {
+    name: "PSX Terminal",
+    image: "/img/projects/psx-terminal.mp4",
+    desc: "A web-based market terminal for the Pakistan Stock Exchange — the Bloomberg-terminal feel: dense, keyboard-driven and real-time, brought to a browser for a market that has had nothing like it. One screen fuses tape, movers, sector breadth, news, filings, charts and portfolio analytics with global markets and watchlists, backed by a 13-role multi-agent LLM engine whose ratings are computed from evidence, never parsed from model prose.",
+  },
+  {
     name: "Vitruvius",
     image: "/img/projects/vitruvius.jpg",
     desc: "An engineering research agent named for Marcus Vitruvius Pollio, running a discover → read → synthesize → verify → review loop with auditable provenance throughout. Covers 5 disciplines with 25 skills, and a blind verifier scored against an adversarial benchmark — 80% correct verdicts, 0 false approvals, 0 false blocks.",

@@ -35,6 +35,7 @@ export const stackGroups: StackGroup[] = [
     accent: "#00D8FF",
     skills: [
       { name: "React", iconifyTag: "logos:react" },
+      { name: "Next.js", iconifyTag: "logos:nextjs-icon" },
       { name: "Zustand", iconifyTag: "devicon:zustand" },
       { name: "Three.js", iconifyTag: "logos:threejs" },
     ],
@@ -72,6 +73,8 @@ export const stackGroups: StackGroup[] = [
     accent: "#FFB800",
     skills: [
       { name: "FastAPI", iconifyTag: "simple-icons:fastapi" },
+      { name: "Hono", iconifyTag: "simple-icons:hono" },
+      { name: "Supabase", iconifyTag: "logos:supabase" },
       { name: "Docker", iconifyTag: "simple-icons:docker" },
       { name: "AWS", iconifyTag: "logos:aws" },
       { name: "Linux", iconifyTag: "logos:linux-tux" },
