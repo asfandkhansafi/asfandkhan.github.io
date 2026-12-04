@@ -9,6 +9,7 @@ function gitCredentialToken() {
 
 const TOKEN = process.env.GITHUB_TOKEN || gitCredentialToken();
 if (!TOKEN) throw new Error("GITHUB_TOKEN is required");
+console.log(`Token source: ${process.env.GITHUB_TOKEN ? "provided secret" : "git credential manager"}`);
 
 const OWNER = "asfandkhansafi";
 const REPO = "asfandkhan.github.io";
@@ -41,6 +42,7 @@ function sh(args) {
   let r = await api("/user", {});
   if (!r.ok) throw new Error(`Failed to get user: ${r.status} ${JSON.stringify(r.body)}`);
   const login = r.body.login;
+  console.log(`Authenticated as @${login}`);
   if (login.toLowerCase() !== OWNER.toLowerCase()) {
     throw new Error(`Token belongs to @${login}, not @${OWNER}. Use a token for the right account.`);
   }

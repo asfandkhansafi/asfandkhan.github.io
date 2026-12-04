@@ -42,7 +42,7 @@ const seoData = {
     "PyTorch",
     "Portfolio",
   ],
-  url: "https://asfandkhan.github.io",
+  url: "https://asfandkhansafi.github.io/asfandkhan.github.io",
   image: "/og.png",
 };
 
