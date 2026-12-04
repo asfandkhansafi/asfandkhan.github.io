@@ -1,5 +1,7 @@
 import Image from "next/image";
 
+import { withBasePath } from "@/lib/base-path";
+
 interface EducationCardProps {
   schoolName: string;
   subHeader: string;
@@ -28,7 +30,7 @@ export function EducationCard({
           {schoolLogo ? (
             <div className="relative h-10 w-10 shrink-0 border border-terminal-border bg-terminal-bg p-1">
               <Image
-                src={schoolLogo}
+                src={withBasePath(schoolLogo)}
                 alt={`${schoolName} logo`}
                 fill
                 className="object-contain p-1"

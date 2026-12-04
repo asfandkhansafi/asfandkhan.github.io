@@ -5,6 +5,7 @@ import { ExternalLink } from "lucide-react";
 import { BrutalCard } from "@/components/primitives/BrutalCard";
 import { GlitchText } from "@/components/primitives/GlitchText";
 import { ProjectVideo } from "@/components/primitives/ProjectVideo";
+import { withBasePath } from "@/lib/base-path";
 
 interface ProjectCardProps {
   name: string;
@@ -30,10 +31,10 @@ export function ProjectCard({
       {image ? (
         <div className="relative -m-6 mb-4 aspect-[16/10] w-[calc(100%+3rem)] overflow-hidden border-b border-terminal-border">
           {image.endsWith(".mp4") ? (
-            <ProjectVideo src={image} name={name} />
+            <ProjectVideo src={withBasePath(image)} name={name} />
           ) : (
             <Image
-              src={image}
+              src={withBasePath(image)}
               alt={name}
               fill
               loading="lazy"

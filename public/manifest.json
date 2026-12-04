@@ -2,14 +2,14 @@
   "name": "Adeer Khan Portfolio",
   "short_name": "Adeer",
   "description": "AI & Machine Learning Researcher - generative AI, digital twins, and the built environment.",
-  "start_url": "/",
-  "scope": "/",
+  "start_url": "/asfandkhan.github.io/",
+  "scope": "/asfandkhan.github.io/",
   "display": "standalone",
   "background_color": "#050505",
   "theme_color": "#39ff14",
   "icons": [
     {
-      "src": "/favicon.png",
+      "src": "/asfandkhan.github.io/favicon.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"

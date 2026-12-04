@@ -5,6 +5,8 @@ import { IBM_Plex_Mono, Space_Mono } from "next/font/google";
 
 import "./globals.css";
 
+import { withBasePath } from "@/lib/base-path";
+
 const spaceMono = Space_Mono({
   subsets: ["latin"],
   weight: ["400", "700"],
@@ -61,11 +63,11 @@ export const metadata: Metadata = {
   alternates: {
     canonical: seoData.url,
   },
-  manifest: "/manifest.json",
+  manifest: withBasePath("/manifest.json"),
   icons: {
-    icon: [{ url: "/favicon.png", type: "image/png" }],
-    shortcut: "/favicon.png",
-    apple: [{ url: "/favicon.png", type: "image/png" }],
+    icon: [{ url: withBasePath("/favicon.png"), type: "image/png" }],
+    shortcut: withBasePath("/favicon.png"),
+    apple: [{ url: withBasePath("/favicon.png"), type: "image/png" }],
   },
   robots: {
     index: true,

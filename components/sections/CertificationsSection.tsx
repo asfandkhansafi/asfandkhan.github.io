@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { SectionTitle } from "@/components/primitives/SectionTitle";
 import { certifications } from "@/data/certifications";
+import { withBasePath } from "@/lib/base-path";
 
 export function CertificationsSection() {
   return (
@@ -16,7 +17,7 @@ export function CertificationsSection() {
           >
             <div className="relative h-7 w-7 shrink-0 border border-terminal-border bg-white p-0.5">
               <Image
-                src={cert.logo}
+                src={withBasePath(cert.logo)}
                 alt={`${cert.issuer} logo`}
                 fill
                 className="object-contain"

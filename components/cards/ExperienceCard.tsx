@@ -1,6 +1,7 @@
 import Image from "next/image";
 
 import { BrutalCard } from "@/components/primitives/BrutalCard";
+import { withBasePath } from "@/lib/base-path";
 
 interface ExperienceCardProps {
   company: string;
@@ -45,7 +46,7 @@ export function ExperienceCard({
 				{companyLogo ? (
 					<div className="relative h-10 w-10 shrink-0 border border-terminal-border bg-terminal-bg p-1">
 						<Image
-							src={companyLogo}
+							src={withBasePath(companyLogo)}
 							alt={`${company} logo`}
 							fill
 							className="object-contain p-1"

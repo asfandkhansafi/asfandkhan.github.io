@@ -3,6 +3,8 @@
 import Image from "next/image";
 import { useState } from "react";
 
+import { withBasePath } from "@/lib/base-path";
+
 const IMAGES = ["/img/profile.jpg", "/img/profile-2.jpg"];
 
 export function HeroProfile() {
@@ -11,7 +13,7 @@ export function HeroProfile() {
   return (
     <div className="profile-glitch shrink-0 translate-x-[10%]">
       <Image
-        src={IMAGES[index]}
+        src={withBasePath(IMAGES[index])}
         alt="Adeer Khan"
         width={900}
         height={1200}

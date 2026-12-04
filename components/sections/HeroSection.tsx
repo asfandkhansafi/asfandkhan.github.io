@@ -8,6 +8,7 @@ import { TerminalLine } from "@/components/primitives/TerminalLine";
 import { TypewriterText } from "@/components/primitives/TypewriterText";
 import { hero } from "@/data/hero";
 import { useCountUp } from "@/hooks/use-count-up";
+import { withBasePath } from "@/lib/base-path";
 
 function StatItem({
   value,
@@ -61,7 +62,7 @@ export function HeroSection() {
         </p>
         <div className="mt-8 flex flex-wrap items-center gap-4">
           <Button asChild>
-            <a href={hero.resumeLink} target="_blank" rel="noreferrer">[ SEE MY RESUME ]</a>
+            <a href={withBasePath(hero.resumeLink)} target="_blank" rel="noreferrer">[ SEE MY RESUME ]</a>
           </Button>
           <StackDropdown />
           <Button asChild>
