@@ -27,7 +27,8 @@ const seoData = {
     "AI & Machine Learning Researcher. MSc in Civil & Environmental Engineering (KAIST). Research on generative AI for automated building design and LLM-integrated digital twins.",
   keywords: [
     "Adeer Khan",
-    "asfandyarkhan",    "AI Research",
+    "asfandkhan",
+    "AI Research",
     "Machine Learning",
     "Deep Learning",
     "Generative AI",
@@ -41,7 +42,7 @@ const seoData = {
     "PyTorch",
     "Portfolio",
   ],
-  url: "https://asfandyarkhan.github.io",
+  url: "https://asfandkhan.github.io",
   image: "/og.png",
 };
 
